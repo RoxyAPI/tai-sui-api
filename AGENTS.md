@@ -3,7 +3,7 @@
 This repo teaches AI coding agents (Cursor, Claude Code, Aider, Codex, Windsurf, RooCode, Gemini CLI) how to use the RoxyAPI feng shui annual afflictions and annual flying stars endpoints.
 
 ## Endpoints
-Both are GET, both take one path parameter, both are in the `feng-shui` domain (one of 14+ in the RoxyAPI catalog), both authenticate with the `X-API-Key` header.
+Both are GET, both take one path parameter, both are in the `feng-shui` domain (one of 18+ in the RoxyAPI catalog), both authenticate with the `X-API-Key` header.
 
 | Endpoint | Operation ID | MCP tool |
 |---|---|---|
